@@ -9,6 +9,22 @@ My experience spans Treasury, financial analytics, enterprise platforms, process
 
 I bring business and technical stakeholders together to understand what needs to change, how to deliver it and what evidence will demonstrate that it works.
 
+## Featured Portfolio — Treasury Automation Solutions 2026
+
+I translate financial and operational requirements into enterprise technology solutions, combining business discovery, technical feasibility, implementation and validation.
+
+[**Explore the eight solution profiles →**](https://github.com/OmarMoralesMX/professional-portfolio#featured-solutions--treasury-automation-2026)
+
+| Solution area | Technologies and capabilities |
+|---|---|
+| Cash visibility & investment reporting | SAP, C#, .NET, Excel |
+| Share repurchase & options reporting | Financial logic, Excel, Outlook, reconciliation |
+| FX pricing & bank metrics | Power BI, DAX, financial analytics |
+| Bank master data & regional pricing | ERP integration, WebView2, controlled automation |
+| Cash flow reconciliation | Balance comparison, validation and risk controls |
+
+These profiles summarize professional experience and transferable solution capabilities without publishing employer-owned source materials.
+
 ## Selected Case Studies
 
 Explore my [Professional Portfolio](https://github.com/OmarMoralesMX/professional-portfolio).
