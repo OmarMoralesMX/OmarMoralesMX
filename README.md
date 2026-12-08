@@ -13,6 +13,12 @@ I bring business and technical stakeholders together to understand what needs to
 
 I translate financial and operational requirements into enterprise technology solutions, combining business discovery, technical feasibility, implementation and validation.
 
+[![Treasury Automation Solutions 2026 — portfolio cover](https://raw.githubusercontent.com/OmarMoralesMX/professional-portfolio/main/Treasury_Automation_Solutions_2026_Cover.png)](https://github.com/OmarMoralesMX/professional-portfolio/blob/main/Omar_Morales_Treasury_Automation_Solutions_2026.pdf)
+
+**[View the full presentation (PDF)](https://github.com/OmarMoralesMX/professional-portfolio/blob/main/Omar_Morales_Treasury_Automation_Solutions_2026.pdf)** · 12 slides · English
+
+Eight enterprise automation initiatives, presented through their business objectives, technology, integrations and operational capabilities.
+
 [**Explore the eight solution profiles →**](https://github.com/OmarMoralesMX/professional-portfolio#featured-solutions--treasury-automation-2026)
 
 | Solution area | Technologies and capabilities |
@@ -35,7 +41,7 @@ Explore my [Professional Portfolio](https://github.com/OmarMoralesMX/professiona
 | [Financial Analytics for Better Execution Decisions](https://github.com/OmarMoralesMX/professional-portfolio/blob/main/case-studies/financial-execution-analytics.md) | Financial analysis and decision support |
 | [Controlled Automation for Master Data Quality](https://github.com/OmarMoralesMX/professional-portfolio/blob/main/case-studies/controlled-master-data-automation.md) | Operational efficiency, implementation and risk management |
 
-Illustrative examples use fictional scenarios and synthetic data. Employer-owned materials are not included.
+The written case studies use fictional illustrative scenarios and synthetic data; they do not include employer-owned materials.
 
 ## Professional Background
 
